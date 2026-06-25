@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Arthur Pan 的软件开发工程师个人网站">
+    <title>Arthur Pan | Personal Website</title>
+    <link rel="stylesheet" href="assets/styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#name" aria-label="返回 Arthur Pan 首页">
+        <span class="brand-mark" aria-hidden="true">AP</span>
+        <span>Arthur Pan</span>
+      </a>
+      <nav class="nav" aria-label="个人网站目录">
+        <a href="#name">姓名</a>
+        <a href="#profile">个人简介</a>
+        <a href="#contact">联系方式</a>
+        <a href="#experience">经历</a>
+        <a href="#education">教育背景</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="name">
+        <div class="hero-copy">
+          <p class="eyebrow" data-field="role">Software Development Engineer</p>
+          <h1 data-field="name">Arthur Pan</h1>
+          <p class="headline" data-field="headline"></p>
+          <div class="hero-actions">
+            <a class="button primary" href="#experience">查看经历</a>
+            <a class="button secondary" href="#contact">联系方式</a>
+          </div>
+        </div>
+
+        <aside class="profile-panel" aria-label="Arthur Pan 简历摘要">
+          <img class="profile-image" src="assets/profile.svg" alt="Arthur Pan profile visual">
+          <div class="stat-grid" id="statGrid"></div>
+        </aside>
+      </section>
+
+      <section class="section split-section" id="profile">
+        <div class="section-kicker">Profile</div>
+        <div>
+          <h2>个人简介</h2>
+          <p class="lead" data-field="summary"></p>
+          <div class="tag-row" id="focusTags"></div>
+        </div>
+      </section>
+
+      <section class="section contact-band" id="contact">
+        <div>
+          <div class="section-kicker">Contact</div>
+          <h2>联系方式</h2>
+          <p data-field="contactNote"></p>
+        </div>
+        <div class="contact-grid" id="contactGrid"></div>
+      </section>
+
+      <section class="section" id="experience">
+        <div class="section-heading">
+          <div class="section-kicker">Experience</div>
+          <h2>经历</h2>
+        </div>
+        <div class="timeline" id="experienceList"></div>
+      </section>
+
+      <section class="section outcome-section" aria-label="项目与发表成果">
+        <div class="section-heading">
+          <div class="section-kicker">Selected Work</div>
+          <h2>项目与发表</h2>
+        </div>
+        <div class="outcome-grid" id="projectList"></div>
+        <div class="publication-list" id="publicationList"></div>
+      </section>
+
+      <section class="section education-section" id="education">
+        <div class="section-heading">
+          <div class="section-kicker">Education</div>
+          <h2>教育背景</h2>
+        </div>
+        <div class="education-grid" id="educationList"></div>
+      </section>
+
+      <section class="section skills-section" aria-label="技术技能">
+        <div class="section-heading">
+          <div class="section-kicker">Technical Skills</div>
+          <h2>技术栈</h2>
+        </div>
+        <div class="skills-grid" id="skillList"></div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>© <span id="year"></span> Arthur Pan</span>
+      <span>GitHub Pages personal website</span>
+    </footer>
+
+    <script src="assets/resume-data.js"></script>
+    <script src="assets/main.js"></script>
+  </body>
+</html>
